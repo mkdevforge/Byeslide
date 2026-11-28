@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Byeslide: presentations written as HTML, made for AI agents</title>
-    <meta name="description" content="Byeslide keeps a presentation as one HTML file per slide, a theme in CSS, and Reveal.js on stage. Agents edit small files; you present, print, or send the deck as one HTML file.">
+    <title>Byeslide: HTML presentations that AI agents can edit</title>
+    <meta name="description" content="Byeslide builds a Reveal.js presentation from one HTML file per slide and a theme in CSS. AI agents edit small files. You present the deck, print it, or send it as one HTML file.">
     <meta property="og:title" content="Byeslide">
-    <meta property="og:description" content="Presentations written as HTML, made for AI agents to edit.">
+    <meta property="og:description" content="HTML presentations that AI agents can edit.">
     <meta property="og:image" content="https://byeslide.mkdevforge.com/assets/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -44,8 +44,8 @@
 
           <div class="hero-top">
             <div class="hero-copy">
-              <p class="hero-lead">Presentations written as HTML, made for AI agents to edit.</p>
-              <p class="hero-sub">One file per slide, a theme in CSS, and Reveal.js to present it. When the talk is over, send the whole deck as one HTML file.</p>
+              <p class="hero-lead">HTML presentations that AI agents can edit.</p>
+              <p class="hero-sub">Each slide is one HTML file. The theme is CSS, and Reveal.js presents the deck. After the talk, send the whole deck as one HTML file.</p>
 
               <div class="hero-actions">
                 <div class="command" data-copy-root>
@@ -62,17 +62,17 @@
               </div>
               <div class="ink-picker" role="group" aria-label="Recolor this page">
                 <span class="ink-picker__label">Inks</span>
-                <button type="button" class="ink-set" aria-pressed="true" data-inks="#0078bf #ff48b0 #ffe800" style="--a: #0078bf; --b: #ff48b0; --c: #ffe800;" aria-label="Blue, pink and yellow"><i></i><i></i><i></i></button>
-                <button type="button" class="ink-set" aria-pressed="false" data-inks="#00838a #ff6c2f #ffb511" style="--a: #00838a; --b: #ff6c2f; --c: #ffb511;" aria-label="Teal, orange and sunflower"><i></i><i></i><i></i></button>
-                <button type="button" class="ink-set" aria-pressed="false" data-inks="#765ba7 #f15060 #82d8d5" style="--a: #765ba7; --b: #f15060; --c: #82d8d5;" aria-label="Purple, red and mint"><i></i><i></i><i></i></button>
-                <button type="button" class="ink-set" aria-pressed="false" data-inks="#3d5588 #ff7477 #5ec8e5" style="--a: #3d5588; --b: #ff7477; --c: #5ec8e5;" aria-label="Navy, coral and aqua"><i></i><i></i><i></i></button>
+                <button type="button" class="ink-set" aria-pressed="true" data-inks="#0078bf #ff48b0 #ffe800" style="--a: #0078bf; --b: #ff48b0; --c: #ffe800;" aria-label="Blue, pink, and yellow"><i></i><i></i><i></i></button>
+                <button type="button" class="ink-set" aria-pressed="false" data-inks="#00838a #ff6c2f #ffb511" style="--a: #00838a; --b: #ff6c2f; --c: #ffb511;" aria-label="Teal, orange, and sunflower"><i></i><i></i><i></i></button>
+                <button type="button" class="ink-set" aria-pressed="false" data-inks="#765ba7 #f15060 #82d8d5" style="--a: #765ba7; --b: #f15060; --c: #82d8d5;" aria-label="Purple, red, and mint"><i></i><i></i><i></i></button>
+                <button type="button" class="ink-set" aria-pressed="false" data-inks="#3d5588 #ff7477 #5ec8e5" style="--a: #3d5588; --b: #ff7477; --c: #5ec8e5;" aria-label="Navy, coral, and aqua"><i></i><i></i><i></i></button>
               </div>
             </div>
           </div>
 
           <h1 class="wordmark overprint" data-text="Byeslide">Byeslide</h1>
 
-          <p class="hero-meta">Open source under the MIT license. Published on <a href="https://www.npmjs.com/package/byeslide">npm</a>.</p>
+          <p class="hero-meta">Byeslide is open source under the MIT license. The package is on <a href="https://www.npmjs.com/package/byeslide">npm</a>.</p>
         </div>
       </section>
 
@@ -82,7 +82,7 @@
           <div class="page plates__grid">
             <div class="plates__copy">
               <h2 class="section-title" id="plates-title">One slide, three plates</h2>
-              <p class="section-intro">A print shop makes a page from separate plates, one per ink. Byeslide keeps a slide's content, theme and runtime apart the same way, so each change lands in one file.</p>
+              <p class="section-intro">A print shop prints a page from separate plates, one for each ink. Byeslide separates the content, the theme, and the runtime of a slide in the same way. Each change goes into one file.</p>
 
               <ol class="plate-steps">
                 <li class="plate-step" data-step-item="1" style="--step-ink: var(--ink-1);">
@@ -91,15 +91,15 @@
                 </li>
                 <li class="plate-step" data-step-item="2" style="--step-ink: var(--ink-2);">
                   <h3>Theme</h3>
-                  <p>Inks, fonts and sizes are CSS custom properties in <code>theme.css</code>. Layout classes live in <code>styles.css</code>.</p>
+                  <p>Inks, fonts, and sizes are CSS custom properties in <code>theme.css</code>. Layout classes are in <code>styles.css</code>.</p>
                 </li>
                 <li class="plate-step" data-step-item="3" style="--step-ink: var(--ink-3);">
                   <h3>Runtime</h3>
-                  <p>Reveal.js presents the deck: transitions, fragments, the speaker view and the print view.</p>
+                  <p>Reveal.js presents the deck with transitions, fragments, the speaker view, and the print view.</p>
                 </li>
                 <li class="plate-step" data-step-item="4" style="--step-ink: var(--text);">
                   <h3>Build</h3>
-                  <p><code>byeslide build</code> prints the three in register, as <code>dist/index.html</code>.</p>
+                  <p><code>byeslide build</code> prints the three plates in register to <code>dist/index.html</code>.</p>
                 </li>
               </ol>
             </div>
@@ -108,7 +108,7 @@
               <div class="plates__stage">
                 <div class="plate plate--content">
                   <div class="mini-slide">
-                    <p class="mini-lead">Presentations written as HTML. One file per slide, a theme in CSS, and Reveal.js to present it.</p>
+                    <p class="mini-lead">HTML presentations. Each slide is one file. The theme is CSS, and Reveal.js presents the deck.</p>
                     <p class="mini-mark">Byeslide</p>
                   </div>
                 </div>
@@ -128,7 +128,7 @@
                 </div>
                 <div class="plates__print">
                   <div class="mini-slide">
-                    <p class="mini-lead">Presentations written as HTML. One file per slide, a theme in CSS, and Reveal.js to present it.</p>
+                    <p class="mini-lead">HTML presentations. Each slide is one file. The theme is CSS, and Reveal.js presents the deck.</p>
                     <p class="mini-mark overprint" data-text="Byeslide">Byeslide</p>
                     <div class="mini-colorbar"><i></i><i></i><i></i><i></i></div>
                     <div class="mini-reg"><i></i><i></i><i></i><i></i></div>
@@ -152,15 +152,15 @@
       <section class="agents" aria-labelledby="agents-title">
         <div class="page">
           <div class="section-head">
-            <h2 class="section-title" id="agents-title">An agent edits one small file</h2>
-            <p class="section-intro">A .pptx stores every position as a number. A Byeslide slide stores its words and structure, and the look comes from shared CSS. An agent changes a slide without doing layout arithmetic.</p>
+            <h2 class="section-title" id="agents-title">An AI agent edits one small file</h2>
+            <p class="section-intro">A .pptx file stores each position as a number. A slide file stores only words and structure, because the theme in shared CSS sets the layout. An agent can change a slide and calculate no positions.</p>
           </div>
 
           <ol class="flow">
             <li class="flow__step">
               <div class="flow__text">
                 <h3>Write the words</h3>
-                <p>Each slide has a Markdown file in <code>content/</code> with its words and speaker notes. It says nothing about the look, so anyone on the team can edit it.</p>
+                <p>Each slide has a content file in <code>content/</code>, a Markdown file with the words and speaker notes of the slide. A content file says nothing about how the slide looks, so anyone on the team can edit it.</p>
               </div>
               <pre class="sheet-code" aria-label="content/04-folder.md"><span class="sheet-code__file">content/04-folder.md</span><span class="c-h"># A deck is a folder you can read</span>
 
@@ -178,7 +178,7 @@ Walk the folder one entry per click.</pre>
             <li class="flow__step">
               <div class="flow__text">
                 <h3>Ask an agent to update the slide</h3>
-                <p>The agent reads the content file and the closest pattern, then edits one slide file. <code>AGENTS.md</code> and the skills in <code>.codex/skills/</code> tell it where to look.</p>
+                <p>The agent reads the content file and the closest pattern file. Then it edits one slide file. <code>AGENTS.md</code> and the skills in <code>.codex/skills/</code> tell the agent which files to read.</p>
               </div>
               <pre class="sheet-code" aria-label="slides/04-folder.html"><span class="sheet-code__file">slides/04-folder.html</span><span class="c-tag">&lt;section</span> <span class="c-attr">class=</span><span class="c-val">"slide"</span><span class="c-tag">&gt;</span>
   <span class="c-tag">&lt;h2</span> <span class="c-attr">class=</span><span class="c-val">"heading"</span><span class="c-tag">&gt;</span>A deck is a folder
@@ -194,7 +194,7 @@ Walk the folder one entry per click.</pre>
             <li class="flow__step">
               <div class="flow__text">
                 <h3>Check before you present</h3>
-                <p><code>byeslide check</code> opens every slide in Chromium and reports text that does not fit, with the file it came from.</p>
+                <p><code>byeslide check</code> opens each slide in Chromium. It reports content that overflows the slide and names the slide file.</p>
               </div>
               <pre class="sheet-code sheet-code--terminal" aria-label="Terminal output of byeslide check"><span class="c-prompt">$</span> byeslide check
 <span class="c-bad">Overflow detected:</span>
@@ -212,21 +212,21 @@ Walk the folder one entry per click.</pre>
       <section class="share" aria-labelledby="share-title">
         <div class="page">
           <div class="section-head">
-            <h2 class="section-title" id="share-title">Present it, print it, or send it as one file</h2>
+            <h2 class="section-title" id="share-title">Present the deck, print it, or send it as one file</h2>
           </div>
 
           <div class="share__grid">
             <article class="share__item">
               <h3>Present</h3>
-              <p>Open the deck in a browser. Press <kbd>S</kbd> for the speaker view with notes, a timer and the next slide.</p>
+              <p>Open the deck in a browser. Press <kbd>S</kbd> to open the speaker view with speaker notes, a timer, and the next slide.</p>
             </article>
             <article class="share__item">
               <h3>Print</h3>
-              <p><code>byeslide pdf</code> writes a PDF of the deck for people who want a static copy to print or annotate.</p>
+              <p><code>byeslide pdf</code> writes a PDF of the deck for people who need a static copy to print or annotate.</p>
             </article>
             <article class="share__item share__item--bundle">
               <h3>Send one file</h3>
-              <p><code>byeslide bundle</code> puts the whole deck into one HTML file. Put it on Teams or SharePoint: people download it, open it in Edge or Chrome, and video, 3D, fragments and speaker notes work offline.</p>
+              <p><code>byeslide bundle</code> writes the whole deck into one HTML file, the bundle. Put the bundle on Teams or SharePoint. People download it and open it in Edge or Chrome. Video, 3D, fragments, and speaker notes work offline.</p>
             </article>
           </div>
 
@@ -236,7 +236,7 @@ Walk the folder one entry per click.</pre>
             <div class="bundle-figure__one" aria-hidden="true">
               <span class="bundle-figure__name">byeslide.html</span>
             </div>
-            <figcaption>The starter deck: 59 files in <code>dist/</code>, one 3.6 MB file after <code>byeslide bundle</code>.</figcaption>
+            <figcaption>The build of the <code>tour</code> starter deck has 59 files in <code>dist/</code>. After <code>byeslide bundle</code>, it is one 3.6 MB file.</figcaption>
           </figure>
         </div>
       </section>
@@ -246,7 +246,7 @@ Walk the folder one entry per click.</pre>
         <div class="page">
           <div class="section-head">
             <h2 class="section-title" id="starter-title">Three starter decks</h2>
-            <p class="section-intro"><code>byeslide init</code> asks which deck to start from. Each one has its own look, patterns and content, and each slide shows a technique you can copy. Open a slide to see it live.</p>
+            <p class="section-intro"><code>byeslide init</code> asks which starter deck to use. Each starter deck has its own theme, pattern files, and content. Each slide shows a technique that you can copy. Select a slide to open it live.</p>
           </div>
 
           <div class="deck-tabs" role="tablist" aria-label="Starter decks" data-tabs>
@@ -267,36 +267,36 @@ Walk the folder one entry per click.</pre>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/0"><img src="assets/slides/tour/01-title.webp?v=ddc78c409a" alt="Title slide with the overprinted Byeslide wordmark" width="1280" height="720" loading="lazy"><span class="gallery__what">Overprinted title</span><span class="gallery__file">01-title.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/1"><img src="assets/slides/tour/02-pptx.webp?v=df03fc4816" alt="An excerpt of PowerPoint XML for one title" width="1280" height="720" loading="lazy"><span class="gallery__what">Auto-animate, part one</span><span class="gallery__file">02-pptx.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/2"><img src="assets/slides/tour/03-html.webp?v=187cc2ed8b" alt="The same title as three lines of HTML" width="1280" height="720" loading="lazy"><span class="gallery__what">Auto-animate, part two</span><span class="gallery__file">03-html.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/3"><img src="assets/slides/tour/04-folder.webp?v=935b91746e" alt="A deck folder tree with one entry highlighted and its callout" width="1280" height="720" loading="lazy"><span class="gallery__what">Fragments with callouts</span><span class="gallery__file">04-folder.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/4"><img src="assets/slides/tour/05-separations.webp?v=571d439358" alt="A slide pulled apart into three plates in 3D" width="1280" height="720" loading="lazy"><span class="gallery__what">CSS 3D driven by fragments</span><span class="gallery__file">05-separations.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/3"><img src="assets/slides/tour/04-folder.webp?v=935b91746e" alt="A deck folder tree with one highlighted entry and its callout" width="1280" height="720" loading="lazy"><span class="gallery__what">Fragments with callouts</span><span class="gallery__file">04-folder.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/4"><img src="assets/slides/tour/05-separations.webp?v=571d439358" alt="A slide split into three 3D plates" width="1280" height="720" loading="lazy"><span class="gallery__what">CSS 3D with fragments</span><span class="gallery__file">05-separations.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/5"><img src="assets/slides/tour/06-sheets.webp?v=db32a4a630" alt="A fan of paper sheets, one for each slide file, over navy" width="1280" height="720" loading="lazy"><span class="gallery__what">Three.js scene</span><span class="gallery__file">06-sheets.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/6"><img src="assets/slides/tour/07-inks.webp?v=249301053e" alt="Ink set buttons next to the theme tokens they change" width="1280" height="720" loading="lazy"><span class="gallery__what">Live theme change</span><span class="gallery__file">07-inks.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/7"><img src="assets/slides/tour/08-slide-file.webp?v=7baffcb394" alt="A slide file with its script lines highlighted" width="1280" height="720" loading="lazy"><span class="gallery__what">Code walkthrough</span><span class="gallery__file">08-slide-file.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/8"><img src="assets/slides/tour/09-check.webp?v=bc1b46f58d" alt="An editable page that overflows, with the check output" width="1280" height="720" loading="lazy"><span class="gallery__what">Live overflow check</span><span class="gallery__file">09-check.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/9"><img src="assets/slides/tour/10-context.webp?v=e5407ded21" alt="A chart of lines read per edit as a deck grows" width="1280" height="720" loading="lazy"><span class="gallery__what">Chart.js with sliders</span><span class="gallery__file">10-context.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/10"><img src="assets/slides/tour/11-live-reload.webp?v=153e2da07b" alt="A screen recording of the preview reloading after an edit" width="1280" height="720" loading="lazy"><span class="gallery__what">Local video</span><span class="gallery__file">11-live-reload.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/11"><img src="assets/slides/tour/12-present.webp?v=0b749cb440" alt="Keyboard keys for presenting from the browser" width="1280" height="720" loading="lazy"><span class="gallery__what">Custom fragment style</span><span class="gallery__file">12-present.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/12"><img src="assets/slides/tour/13-bundle.webp?v=946f1f94bb" alt="Many small file tiles next to the one HTML file they turn into" width="1280" height="720" loading="lazy"><span class="gallery__what">Many elements, one fragment</span><span class="gallery__file">13-bundle.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/13"><img src="assets/slides/tour/14-start.webp?v=a8fd7d25a9" alt="The commands to start a deck on a yellow slide" width="1280" height="720" loading="lazy"><span class="gallery__what">Typed terminal lines</span><span class="gallery__file">14-start.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/6"><img src="assets/slides/tour/07-inks.webp?v=249301053e" alt="Ink set buttons next to the design tokens they change" width="1280" height="720" loading="lazy"><span class="gallery__what">Live theme change</span><span class="gallery__file">07-inks.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/7"><img src="assets/slides/tour/08-slide-file.webp?v=7baffcb394" alt="A slide file with highlighted script lines" width="1280" height="720" loading="lazy"><span class="gallery__what">Code walkthrough</span><span class="gallery__file">08-slide-file.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/8"><img src="assets/slides/tour/09-check.webp?v=bc1b46f58d" alt="An editable page that overflows, with the byeslide check output" width="1280" height="720" loading="lazy"><span class="gallery__what">Live overflow check</span><span class="gallery__file">09-check.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/9"><img src="assets/slides/tour/10-context.webp?v=e5407ded21" alt="A chart of lines an AI agent reads per edit as a deck grows" width="1280" height="720" loading="lazy"><span class="gallery__what">Chart.js with sliders</span><span class="gallery__file">10-context.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/10"><img src="assets/slides/tour/11-live-reload.webp?v=153e2da07b" alt="A screen recording of preview reloading after an edit" width="1280" height="720" loading="lazy"><span class="gallery__what">Local video</span><span class="gallery__file">11-live-reload.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/11"><img src="assets/slides/tour/12-present.webp?v=0b749cb440" alt="Keyboard keys for presenting from a browser" width="1280" height="720" loading="lazy"><span class="gallery__what">Custom fragment style</span><span class="gallery__file">12-present.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/12"><img src="assets/slides/tour/13-bundle.webp?v=946f1f94bb" alt="Many small file tiles next to the one HTML file they become" width="1280" height="720" loading="lazy"><span class="gallery__what">Many elements, one fragment</span><span class="gallery__file">13-bundle.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/tour/#/13"><img src="assets/slides/tour/14-start.webp?v=a8fd7d25a9" alt="Commands to start a deck on a yellow slide" width="1280" height="720" loading="lazy"><span class="gallery__what">Typed terminal lines</span><span class="gallery__file">14-start.html</span></a></li>
           </ol>
           </div>
           <div class="deck-panel" role="tabpanel" id="panel-report" aria-labelledby="tab-report" hidden>
           <p class="deck-panel__init"><code>byeslide init my-deck --template report</code> &nbsp;16 slides</p>
           <ol class="gallery">
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/0"><img src="assets/slides/report/01-title.webp?v=6d4152d60f" alt="Navy cover for Acme Corp's Q3 2026 business review, with a scale of the quarter" width="1280" height="720" loading="lazy"><span class="gallery__what">Cover with the quarter as a scale</span><span class="gallery__file">01-title.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/0"><img src="assets/slides/report/01-title.webp?v=6d4152d60f" alt="Navy cover for the Acme Corp Q3 2026 business review with a scale of the quarter" width="1280" height="720" loading="lazy"><span class="gallery__what">Cover with the quarter as a scale</span><span class="gallery__file">01-title.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/1"><img src="assets/slides/report/02-summary.webp?v=1853b9bb03" alt="Five numbered key messages, each with a bold lead and page references" width="1280" height="720" loading="lazy"><span class="gallery__what">Executive summary</span><span class="gallery__file">02-summary.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/2"><img src="assets/slides/report/03-contents.webp?v=dd8d4a4705" alt="The three sections and the appendix with page numbers" width="1280" height="720" loading="lazy"><span class="gallery__what">Contents</span><span class="gallery__file">03-contents.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/3"><img src="assets/slides/report/04-performance.webp?v=0a3b4ef230" alt="Divider for the Performance section, with its pages" width="1280" height="720" loading="lazy"><span class="gallery__what">Section divider</span><span class="gallery__file">04-performance.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/4"><img src="assets/slides/report/05-revenue.webp?v=3d1ca88029" alt="Revenue by quarter against plan, with a box that explains what it means" width="1280" height="720" loading="lazy"><span class="gallery__what">Chart with takeaway box</span><span class="gallery__file">05-revenue.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/5"><img src="assets/slides/report/06-segments.webp?v=04308a8b0c" alt="Revenue by segment against plan, with numbered notes" width="1280" height="720" loading="lazy"><span class="gallery__what">Bars with numbered callouts</span><span class="gallery__file">06-segments.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/6"><img src="assets/slides/report/07-customers.webp?v=2244a5e2f7" alt="New and lost software customers by quarter, with numbered notes" width="1280" height="720" loading="lazy"><span class="gallery__what">Bars above and below zero</span><span class="gallery__file">07-customers.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/7"><img src="assets/slides/report/08-margin.webp?v=64b46b7bcd" alt="Operating margin bridge from Q2 to Q3, with what drove the change" width="1280" height="720" loading="lazy"><span class="gallery__what">Waterfall</span><span class="gallery__file">08-margin.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/8"><img src="assets/slides/report/09-scorecard.webp?v=8a8f649c9b" alt="Key measures against plan and last year, with status dots and words" width="1280" height="720" loading="lazy"><span class="gallery__what">Scorecard with status</span><span class="gallery__file">09-scorecard.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/3"><img src="assets/slides/report/04-performance.webp?v=0a3b4ef230" alt="Divider for the Performance section with its page numbers" width="1280" height="720" loading="lazy"><span class="gallery__what">Section divider</span><span class="gallery__file">04-performance.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/4"><img src="assets/slides/report/05-revenue.webp?v=3d1ca88029" alt="Revenue by quarter against plan with a box that explains what it means" width="1280" height="720" loading="lazy"><span class="gallery__what">Chart with takeaway box</span><span class="gallery__file">05-revenue.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/5"><img src="assets/slides/report/06-segments.webp?v=04308a8b0c" alt="Revenue by segment against plan with numbered notes" width="1280" height="720" loading="lazy"><span class="gallery__what">Bars with numbered callouts</span><span class="gallery__file">06-segments.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/6"><img src="assets/slides/report/07-customers.webp?v=2244a5e2f7" alt="New and lost software customers by quarter with numbered notes" width="1280" height="720" loading="lazy"><span class="gallery__what">Bars above and below zero</span><span class="gallery__file">07-customers.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/7"><img src="assets/slides/report/08-margin.webp?v=64b46b7bcd" alt="Operating margin bridge from Q2 to Q3 with the causes of the change" width="1280" height="720" loading="lazy"><span class="gallery__what">Waterfall</span><span class="gallery__file">08-margin.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/8"><img src="assets/slides/report/09-scorecard.webp?v=8a8f649c9b" alt="Key measures against plan and last year with status dots and words" width="1280" height="720" loading="lazy"><span class="gallery__what">Scorecard with status</span><span class="gallery__file">09-scorecard.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/9"><img src="assets/slides/report/10-outlook.webp?v=53cdba0c7e" alt="Divider for the Outlook and risks section" width="1280" height="720" loading="lazy"><span class="gallery__what">Section divider</span><span class="gallery__file">10-outlook.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/10"><img src="assets/slides/report/11-risks.webp?v=ef9981bc22" alt="Risks placed by likelihood and impact, beside a table of owners and responses" width="1280" height="720" loading="lazy"><span class="gallery__what">2x2 risk matrix</span><span class="gallery__file">11-risks.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/11"><img src="assets/slides/report/12-roadmap.webp?v=de14cd58be" alt="Fourth-quarter roadmap with workstreams, bars and milestones" width="1280" height="720" loading="lazy"><span class="gallery__what">Gantt roadmap</span><span class="gallery__file">12-roadmap.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/10"><img src="assets/slides/report/11-risks.webp?v=ef9981bc22" alt="A risk matrix by likelihood and impact beside a table of owners and responses" width="1280" height="720" loading="lazy"><span class="gallery__what">2x2 risk matrix</span><span class="gallery__file">11-risks.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/11"><img src="assets/slides/report/12-roadmap.webp?v=de14cd58be" alt="Fourth-quarter roadmap with workstreams, bars, and milestones" width="1280" height="720" loading="lazy"><span class="gallery__what">Gantt roadmap</span><span class="gallery__file">12-roadmap.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/12"><img src="assets/slides/report/13-decisions.webp?v=b4fd4cb3f9" alt="Divider for the Decisions section" width="1280" height="720" loading="lazy"><span class="gallery__what">Section divider</span><span class="gallery__file">13-decisions.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/13"><img src="assets/slides/report/14-options.webp?v=e1d242e394" alt="Three options for chip supply compared, with a recommendation" width="1280" height="720" loading="lazy"><span class="gallery__what">Options with Harvey balls</span><span class="gallery__file">14-options.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/13"><img src="assets/slides/report/14-options.webp?v=e1d242e394" alt="Three chip supply options side by side with a recommendation" width="1280" height="720" loading="lazy"><span class="gallery__what">Options with Harvey balls</span><span class="gallery__file">14-options.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/14"><img src="assets/slides/report/15-next-steps.webp?v=7a48e5d36b" alt="Three decisions with owners and dates, and the next steps" width="1280" height="720" loading="lazy"><span class="gallery__what">Decisions and next steps</span><span class="gallery__file">15-next-steps.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/report/#/15"><img src="assets/slides/report/16-appendix.webp?v=730b8060a5" alt="Definitions and data sources" width="1280" height="720" loading="lazy"><span class="gallery__what">Appendix</span><span class="gallery__file">16-appendix.html</span></a></li>
           </ol>
@@ -305,16 +305,16 @@ Walk the folder one entry per click.</pre>
           <p class="deck-panel__init"><code>byeslide init my-deck --template lesson</code> &nbsp;12 slides</p>
           <ol class="gallery">
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/0"><img src="assets/slides/lesson/01-title.webp?v=84f315e5c2" alt="Title slide asking why the Moon has phases, with a drawn Moon" width="1280" height="720" loading="lazy"><span class="gallery__what">The big question</span><span class="gallery__file">01-title.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/1"><img src="assets/slides/lesson/02-vote.webp?v=e397b02841" alt="Three explanations with buttons that count the class's votes" width="1280" height="720" loading="lazy"><span class="gallery__what">Live class vote</span><span class="gallery__file">02-vote.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/2"><img src="assets/slides/lesson/03-goals.webp?v=54b1cb7101" alt="Four goals, each with a Moon a little fuller than the last" width="1280" height="720" loading="lazy"><span class="gallery__what">Learning goals</span><span class="gallery__file">03-goals.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/1"><img src="assets/slides/lesson/02-vote.webp?v=e397b02841" alt="Three explanations with buttons that count the votes of the class" width="1280" height="720" loading="lazy"><span class="gallery__what">Live class vote</span><span class="gallery__file">02-vote.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/2"><img src="assets/slides/lesson/03-goals.webp?v=54b1cb7101" alt="Four goals, each with a fuller Moon than the last" width="1280" height="720" loading="lazy"><span class="gallery__what">Learning goals</span><span class="gallery__file">03-goals.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/3"><img src="assets/slides/lesson/04-facts.webp?v=2139857460" alt="Three key facts about sunlight and the Moon, with drawings" width="1280" height="720" loading="lazy"><span class="gallery__what">Facts one at a time</span><span class="gallery__file">04-facts.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/4"><img src="assets/slides/lesson/05-model.webp?v=6b5bc3c06c" alt="A top view of the Moon around Earth next to the phase seen from Earth" width="1280" height="720" loading="lazy"><span class="gallery__what">Interactive Moon model</span><span class="gallery__file">05-model.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/5"><img src="assets/slides/lesson/06-phases.webp?v=f29d4c4d8b" alt="The eight Moon phases in order, with their names and days" width="1280" height="720" loading="lazy"><span class="gallery__what">The eight phases</span><span class="gallery__file">06-phases.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/6"><img src="assets/slides/lesson/07-predict.webp?v=5ee4c104aa" alt="Four possible Moons with the right answer revealed" width="1280" height="720" loading="lazy"><span class="gallery__what">Prediction with answer</span><span class="gallery__file">07-predict.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/7"><img src="assets/slides/lesson/08-shadow.webp?v=4d34c1e29c" alt="Phases compared with a lunar eclipse" width="1280" height="720" loading="lazy"><span class="gallery__what">Busting a myth</span><span class="gallery__file">08-shadow.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/5"><img src="assets/slides/lesson/06-phases.webp?v=f29d4c4d8b" alt="The eight Moon phases in order with their names and days" width="1280" height="720" loading="lazy"><span class="gallery__what">The eight phases</span><span class="gallery__file">06-phases.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/6"><img src="assets/slides/lesson/07-predict.webp?v=5ee4c104aa" alt="Four possible Moons with the correct answer shown" width="1280" height="720" loading="lazy"><span class="gallery__what">Prediction with answer</span><span class="gallery__file">07-predict.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/7"><img src="assets/slides/lesson/08-shadow.webp?v=4d34c1e29c" alt="Moon phases next to a lunar eclipse" width="1280" height="720" loading="lazy"><span class="gallery__what">Correcting a myth</span><span class="gallery__file">08-shadow.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/8"><img src="assets/slides/lesson/09-think-pair-share.webp?v=6cf2e8f307" alt="A discussion question with a two-minute countdown timer" width="1280" height="720" loading="lazy"><span class="gallery__what">Timer on the slide</span><span class="gallery__file">09-think-pair-share.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/9"><img src="assets/slides/lesson/10-activity.webp?v=da0d31096b" alt="Materials and numbered steps for the lamp and ball activity" width="1280" height="720" loading="lazy"><span class="gallery__what">Activity steps</span><span class="gallery__file">10-activity.html</span></a></li>
-            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/10"><img src="assets/slides/lesson/11-exit-ticket.webp?v=ccaac23388" alt="Three questions with answers the teacher reveals" width="1280" height="720" loading="lazy"><span class="gallery__what">Exit ticket</span><span class="gallery__file">11-exit-ticket.html</span></a></li>
+            <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/10"><img src="assets/slides/lesson/11-exit-ticket.webp?v=ccaac23388" alt="Three questions with answers that the teacher reveals" width="1280" height="720" loading="lazy"><span class="gallery__what">Exit ticket</span><span class="gallery__file">11-exit-ticket.html</span></a></li>
             <li><a class="gallery__item" href="https://byeslide-example.mkdevforge.com/lesson/#/11"><img src="assets/slides/lesson/12-summary.webp?v=18eaf2bbd4" alt="A summary and a seven-night Moon diary to print" width="1280" height="720" loading="lazy"><span class="gallery__what">Printable homework</span><span class="gallery__file">12-summary.html</span></a></li>
           </ol>
           </div>
@@ -326,8 +326,8 @@ Walk the folder one entry per click.</pre>
         <div class="page start__grid">
           <div class="start__copy">
             <h2 class="start__title" id="start-title">Start a deck</h2>
-            <p>You get the starter deck. Replace it one slide at a time, or ask an agent to.</p>
-            <p class="start__note">Needs Node.js 22 or later and pnpm. Run <code>pnpm install:browsers</code> once before <code>pnpm check</code> or <code>pnpm pdf</code>.</p>
+            <p>The command creates a starter deck. Replace its slides one at a time, or ask an agent to replace them.</p>
+            <p class="start__note">You need Node.js 22 or later and pnpm. Before the first <code>pnpm check</code>, <code>pnpm screenshot</code>, or <code>pnpm pdf</code>, run <code>pnpm install:browsers</code> one time.</p>
           </div>
           <div class="terminal" data-copy-root>
             <button class="terminal__copy" type="button" data-copy>Copy</button>
@@ -346,7 +346,7 @@ Walk the folder one entry per click.</pre>
             <p class="toc__title" id="docs-title">Docs</p>
             <ol>
               <li><a href="#structure">Deck structure</a></li>
-              <li><a href="#templates">Starter templates</a></li>
+              <li><a href="#templates">Starter decks</a></li>
               <li><a href="#content-folder">Content files</a></li>
               <li><a href="#authoring">Writing slides</a></li>
               <li><a href="#scripts">Scripts in slides</a></li>
@@ -362,7 +362,7 @@ Walk the folder one entry per click.</pre>
           <div class="doc">
             <section class="doc__section" id="structure">
               <h2>Deck structure</h2>
-              <p>A deck is a normal folder. You edit the source files. The build writes the presentation to <code>dist/</code>.</p>
+              <p>A deck is a folder. You edit the source files, and <code>byeslide build</code> writes the built deck to <code>dist/</code>.</p>
 <pre class="doc-code"><code>my-deck/
   deck.config.js    title, size, plugins
   theme.css         design tokens
@@ -372,24 +372,24 @@ Walk the folder one entry per click.</pre>
   slides/           one HTML file per slide
   assets/           fonts, images, video, scripts
   dist/             build output</code></pre>
-              <p>File names set the slide order: <code>slides/01-title.html</code> comes before <code>slides/02-agenda.html</code>. Never edit <code>dist/</code> by hand. The next build replaces it.</p>
+              <p>File names set the slide order. For example, <code>slides/01-title.html</code> comes before <code>slides/02-agenda.html</code>. Do not edit the files in <code>dist/</code>. The next build replaces them.</p>
             </section>
 
             <section class="doc__section" id="templates">
-              <h2>Starter templates</h2>
-              <p><code>byeslide init</code> asks which starter deck to begin from. Use the arrow keys or a number, then Enter. To choose without the question, pass <code>--template</code>:</p>
+              <h2>Starter decks</h2>
+              <p><code>byeslide init</code> asks which starter deck to use. Select one with the arrow keys or a number, then press Enter. To skip the question, pass <code>--template</code>:</p>
 <pre class="doc-code"><code>pnpm dlx byeslide init my-deck --template lesson</code></pre>
               <dl class="doc-dl">
-                <div><dt><code>tour</code> (default)</dt><dd>Presents Byeslide itself. Each slide shows one technique: 3D, charts, fragments, video.</dd></div>
-                <div><dt><code>report</code></dt><dd>A board-style quarterly review for a made-up company: executive summary, exhibits, risks and decisions.</dd></div>
-                <div><dt><code>lesson</code></dt><dd>A science lesson for ages 10 to 12, "Why does the Moon have phases?", with a live model, predictions and an exit ticket.</dd></div>
+                <div><dt><code>tour</code> (default)</dt><dd>Presents Byeslide itself. Each slide shows one technique, such as 3D, a chart, fragments, or video.</dd></div>
+                <div><dt><code>report</code></dt><dd>A quarterly review for the board of a made-up company. It has an executive summary, exhibits, risks, and decisions.</dd></div>
+                <div><dt><code>lesson</code></dt><dd>A science lesson for ages 10 to 12, "Why does the Moon have phases?". It has a live model, predictions, and an exit ticket.</dd></div>
               </dl>
-              <p>Each template has its own theme, patterns and content files. The agent skills are the same in all of them. When <code>init</code> runs without a terminal, for example from an agent or a script, it does not ask: it uses <code>tour</code> and says so. <code>byeslide templates</code> lists the templates.</p>
+              <p>Each starter deck has its own theme, pattern files, and content. The agent skills are the same in every starter deck. If <code>init</code> runs without a terminal, for example from an agent or a script, it does not ask. It uses <code>tour</code> and prints a message that says so. <code>byeslide templates</code> lists the starter decks.</p>
             </section>
 
             <section class="doc__section" id="content-folder">
               <h2>Content files</h2>
-              <p><code>content/NN-name.md</code> holds the words, data and speaker notes for <code>slides/NN-name.html</code>. People who do not write HTML edit these files, then ask an agent to update the slides.</p>
+              <p><code>content/NN-name.md</code> holds the words, data, and speaker notes for <code>slides/NN-name.html</code>. A person who does not write HTML can edit the content file and ask an agent to update the slide file.</p>
 <pre class="doc-code"><code># Pilot plan
 
 Two teams start in March. We decide in May whether to widen the pilot.
@@ -397,31 +397,34 @@ Two teams start in March. We decide in May whether to widen the pilot.
 ## Speaker notes
 
 Pause here for questions.</code></pre>
-              <p>A content file describes what the audience sees and hears, not how it looks. The look comes from <code>theme.css</code>, <code>styles.css</code> and the slide file.</p>
+              <p>A content file describes what the audience sees and hears, not how the slide looks. The look of the slide comes from <code>theme.css</code>, <code>styles.css</code>, and the slide file.</p>
             </section>
 
             <section class="doc__section" id="authoring">
               <h2>Writing slides</h2>
               <ol class="doc-steps">
-                <li>Write or update the slide's words in <code>content/NN-name.md</code>.</li>
-                <li>Pick the closest file in <code>patterns/</code>.</li>
-                <li>Copy it to <code>slides/NN-name.html</code> and replace the content.</li>
-                <li>Run <code>pnpm build</code>, then <code>pnpm check</code>.</li>
+                <li>Write the words and speaker notes of the slide in <code>content/NN-name.md</code>.</li>
+                <li>Find the pattern file in <code>patterns/</code> that is closest to the slide.</li>
+                <li>Copy the pattern file to <code>slides/NN-name.html</code>.</li>
+                <li>Replace the content of the pattern with the content of the slide.</li>
+                <li>Change the structure only where the slide needs it.</li>
+                <li>Run <code>pnpm build</code>, <code>pnpm check</code>, and <code>pnpm screenshot</code>.</li>
               </ol>
-              <p>A slide file is an HTML fragment or a single <code>&lt;section&gt;</code>. The build wraps fragments in a Reveal <code>&lt;section&gt;</code>. Full HTML documents also work: the build uses their <code>&lt;body&gt;</code>.</p>
-              <p>Put speaker notes in <code>&lt;aside class="notes"&gt;</code> inside the slide. Use Reveal features as usual: <code>class="fragment"</code>, <code>data-auto-animate</code>, <code>data-background-color</code>, and the rest.</p>
+              <p>A slide file is an HTML fragment or a single <code>&lt;section&gt;</code> element. <code>build</code> puts each fragment in a Reveal.js <code>&lt;section&gt;</code> element. A full HTML document also works, and <code>build</code> uses the content of its <code>&lt;body&gt;</code>.</p>
+              <p>Put speaker notes in <code>&lt;aside class="notes"&gt;</code> in the slide file. Reveal.js features work as usual, for example <code>class="fragment"</code>, <code>data-auto-animate</code>, and <code>data-background-color</code>.</p>
             </section>
 
             <section class="doc__section" id="scripts">
               <h2>Scripts in slides</h2>
-              <p>A slide can load a library and run its own setup code. The build moves slide scripts after Reveal starts. It keeps every inline script, and it loads a shared external script only once.</p>
+              <p>A slide file can load a library and run its own setup script. <code>build</code> moves the scripts so that they run after Reveal.js starts. It keeps each inline script with its slide. If many slide files load the same external script, <code>build</code> loads it one time.</p>
 <pre class="doc-code"><code>&lt;canvas data-chart&gt;&lt;/canvas&gt;
 &lt;script src="./assets/vendor/chart.umd.js"&gt;&lt;/script&gt;
 &lt;script&gt;
   const slide = Byeslide.slideForScript(document.currentScript);
   new Chart(slide.querySelector("[data-chart]"), config);
 &lt;/script&gt;</code></pre>
-              <p>In an inline module script, use <code>Byeslide.slideForScript(import.meta)</code> or <code>import.meta.byeslideSlide</code>. Add <code>data-byeslide-repeat</code> to an external script that must run once for each slide that includes it. Keep libraries in <code>assets/vendor/</code> so the deck works offline.</p>
+              <p><code>Byeslide.slideForScript(document.currentScript)</code> gives the slide that the script came from. In an inline module script, call <code>Byeslide.slideForScript(import.meta)</code> or read <code>import.meta.byeslideSlide</code>.</p>
+              <p>To run an external script one time for each slide file that loads it, add <code>data-byeslide-repeat</code> to the script tag. Keep libraries in <code>assets/vendor/</code> so that the deck works offline.</p>
             </section>
 
             <section class="doc__section" id="config">
@@ -430,15 +433,15 @@ Pause here for questions.</code></pre>
                 <table>
                   <thead><tr><th scope="col">Option</th><th scope="col">Default</th><th scope="col">Use</th></tr></thead>
                   <tbody>
-                    <tr><td><code>title</code>, <code>description</code></td><td><code>"Untitled Byeslide Deck"</code>, <code>""</code></td><td>Page title and meta description. <code>bundle</code> and <code>pdf</code> name their files after the title.</td></tr>
-                    <tr><td><code>width</code>, <code>height</code></td><td><code>1920</code>, <code>1080</code></td><td>The fixed logical slide size. <code>check</code> measures against it.</td></tr>
-                    <tr><td><code>theme</code>, <code>styles</code></td><td><code>"theme.css"</code>, <code>"styles.css"</code></td><td>CSS files for the deck. Each can be a list.</td></tr>
-                    <tr><td><code>plugins</code></td><td><code>["notes", "highlight", "search", "zoom"]</code></td><td>Reveal plugins. <code>markdown</code> and <code>math</code> also work by name.</td></tr>
-                    <tr><td><code>transition</code>, <code>backgroundTransition</code></td><td><code>"slide"</code>, <code>"fade"</code></td><td>Reveal transitions.</td></tr>
-                    <tr><td><code>controls</code>, <code>progress</code>, <code>hash</code>, <code>slideNumber</code>, <code>center</code></td><td><code>true</code>, <code>true</code>, <code>true</code>, <code>false</code>, <code>false</code></td><td>Reveal options with the same names.</td></tr>
-                    <tr><td><code>margin</code>, <code>minScale</code>, <code>maxScale</code></td><td><code>0.04</code>, <code>0.2</code>, <code>2</code></td><td>How Reveal scales the slide to the window.</td></tr>
+                    <tr><td><code>title</code>, <code>description</code></td><td><code>"Untitled Byeslide Deck"</code>, <code>""</code></td><td>Page title and meta description. <code>bundle</code> and <code>pdf</code> name their output files after the title.</td></tr>
+                    <tr><td><code>width</code>, <code>height</code></td><td><code>1920</code>, <code>1080</code></td><td>The size of the slide before Reveal.js scales it. <code>check</code> measures overflow against this size.</td></tr>
+                    <tr><td><code>theme</code>, <code>styles</code></td><td><code>"theme.css"</code>, <code>"styles.css"</code></td><td>The CSS files of the deck. Each option can be a list of files.</td></tr>
+                    <tr><td><code>plugins</code></td><td><code>["notes", "highlight", "search", "zoom"]</code></td><td>Reveal.js plugins. <code>markdown</code> and <code>math</code> also work by name.</td></tr>
+                    <tr><td><code>transition</code>, <code>backgroundTransition</code></td><td><code>"slide"</code>, <code>"fade"</code></td><td>Reveal.js transitions.</td></tr>
+                    <tr><td><code>controls</code>, <code>progress</code>, <code>hash</code>, <code>slideNumber</code>, <code>center</code></td><td><code>true</code>, <code>true</code>, <code>true</code>, <code>false</code>, <code>false</code></td><td>Reveal.js options with the same names.</td></tr>
+                    <tr><td><code>margin</code>, <code>minScale</code>, <code>maxScale</code></td><td><code>0.04</code>, <code>0.2</code>, <code>2</code></td><td>How Reveal.js scales the slide to the window.</td></tr>
                     <tr><td><code>outDir</code>, <code>slidesDir</code>, <code>patternsDir</code>, <code>assetsDir</code></td><td><code>"dist"</code>, <code>"slides"</code>, <code>"patterns"</code>, <code>"assets"</code></td><td>Folder names.</td></tr>
-                    <tr><td><code>reveal</code></td><td><code>{}</code></td><td>Any other Reveal option, passed as it is. The starter uses <code>display: "flex"</code>.</td></tr>
+                    <tr><td><code>reveal</code></td><td><code>{}</code></td><td>Any other Reveal.js option. Byeslide passes it to Reveal.js without a change. The starter decks set <code>display: "flex"</code>.</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -447,60 +450,60 @@ Pause here for questions.</code></pre>
             <section class="doc__section" id="commands">
               <h2>Commands</h2>
               <dl class="command-list">
-                <div><dt><code>byeslide init <span class="nw">[dir]</span> <span class="nw">[--template tour|report|lesson]</span> <span class="nw">[--force]</span></code></dt><dd>Creates a deck from a starter template, and asks which one when you leave out <code>--template</code>. <code>--force</code> writes into a folder that is not empty.</dd></div>
-                <div><dt><code>byeslide templates</code></dt><dd>Lists the starter templates.</dd></div>
-                <div><dt><code>byeslide build <span class="nw">[dir]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes the deck to <code>dist/index.html</code> with a local copy of Reveal.js and your assets.</dd></div>
-                <div><dt><code>byeslide preview <span class="nw">[dir]</span> <span class="nw">[--host 127.0.0.1]</span> <span class="nw">[--port 4173]</span> <span class="nw">[--out dist]</span></code></dt><dd>Serves the deck, rebuilds on every change and reloads the browser.</dd></div>
-                <div><dt><code>byeslide check <span class="nw">[dir]</span> <span class="nw">[--json]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Opens each slide in Chromium and reports content that does not fit.</dd></div>
-                <div><dt><code>byeslide pdf <span class="nw">[dir]</span> <span class="nw">[--output dist/&lt;title&gt;.pdf]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Exports the print view to PDF.</dd></div>
-                <div><dt><code>byeslide screenshot <span class="nw">[dir]</span> <span class="nw">[--slides 2,5-7]</span> <span class="nw">[--wait 1000]</span> <span class="nw">[--output dist/screenshots]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes one PNG per slide and a contact sheet, <code>sheet.png</code>, with every slide on one image.</dd></div>
+                <div><dt><code>byeslide init <span class="nw">[dir]</span> <span class="nw">[--template tour|report|lesson]</span> <span class="nw">[--force]</span></code></dt><dd>Creates a deck from a starter deck. Without <code>--template</code>, it asks which starter deck to use. <code>--force</code> writes into a folder that is not empty.</dd></div>
+                <div><dt><code>byeslide templates</code></dt><dd>Lists the starter decks.</dd></div>
+                <div><dt><code>byeslide build <span class="nw">[dir]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes the built deck to <code>dist/index.html</code>, with a local copy of Reveal.js and the assets of the deck.</dd></div>
+                <div><dt><code>byeslide preview <span class="nw">[dir]</span> <span class="nw">[--host 127.0.0.1]</span> <span class="nw">[--port 4173]</span> <span class="nw">[--out dist]</span></code></dt><dd>Serves the deck. When a file changes, it builds the deck again and reloads the browser.</dd></div>
+                <div><dt><code>byeslide check <span class="nw">[dir]</span> <span class="nw">[--json]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Opens each slide in Chromium and reports content that overflows the slide.</dd></div>
+                <div><dt><code>byeslide pdf <span class="nw">[dir]</span> <span class="nw">[--output dist/&lt;title&gt;.pdf]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes the print view of the deck to a PDF file.</dd></div>
+                <div><dt><code>byeslide screenshot <span class="nw">[dir]</span> <span class="nw">[--slides 2,5-7]</span> <span class="nw">[--wait 1000]</span> <span class="nw">[--output dist/screenshots]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes one PNG file per slide and a contact sheet, <code>sheet.png</code>, that shows every slide in one image.</dd></div>
                 <div><dt><code>byeslide bundle <span class="nw">[dir]</span> <span class="nw">[--output dist/&lt;title&gt;.html]</span> <span class="nw">[--max-asset-mb 20]</span> <span class="nw">[--link-large-media]</span> <span class="nw">[--out dist]</span> <span class="nw">[--no-clean]</span></code></dt><dd>Writes the whole deck into one HTML file that opens offline.</dd></div>
                 <div><dt><code>byeslide patterns <span class="nw">[dir]</span></code></dt><dd>Lists the pattern files.</dd></div>
-                <div><dt><code>byeslide install-browsers <span class="nw">[chromium]</span></code></dt><dd>Installs the Chromium that <code>check</code>, <code>screenshot</code> and <code>pdf</code> use.</dd></div>
+                <div><dt><code>byeslide install-browsers <span class="nw">[chromium]</span></code></dt><dd>Installs the Chromium browser that <code>check</code>, <code>screenshot</code>, and <code>pdf</code> use.</dd></div>
                 <div><dt><code>byeslide --version</code></dt><dd>Prints the installed version.</dd></div>
               </dl>
-              <p>A deck installs Byeslide as a dev dependency, so inside a deck run these commands as <code>pnpm exec byeslide</code>, or use the scripts in the starter's <code>package.json</code>: <code>pnpm build</code>, <code>pnpm preview</code>, <code>pnpm check</code>, <code>pnpm screenshot</code>, <code>pnpm pdf</code> and <code>pnpm bundle</code>. <code>pnpm pdf</code> writes <code>dist/deck.pdf</code>.</p>
+              <p>A deck installs Byeslide as a dev dependency. In a deck folder, run the commands as <code>pnpm exec byeslide</code>, or use the scripts in <code>package.json</code>: <code>pnpm build</code>, <code>pnpm preview</code>, <code>pnpm check</code>, <code>pnpm screenshot</code>, <code>pnpm pdf</code>, and <code>pnpm bundle</code>. <code>pnpm pdf</code> writes <code>dist/deck.pdf</code>.</p>
             </section>
 
             <section class="doc__section" id="presenting">
               <h2>Presenting and PDF</h2>
               <ul class="key-list">
-                <li><kbd>S</kbd> Opens the speaker view: notes, a timer, the current slide and the next slide.</li>
-                <li><kbd>F</kbd> Full screen. <kbd>Esc</kbd> shows all slides at once.</li>
-                <li><kbd>P</kbd> In preview, writes <code>dist/deck.pdf</code>. In a static build, it opens the browser's print dialog.</li>
+                <li><kbd>S</kbd> Opens the speaker view with speaker notes, a timer, the current slide, and the next slide.</li>
+                <li><kbd>F</kbd> Opens full screen. Press <kbd>Esc</kbd> to show all slides at once.</li>
+                <li><kbd>P</kbd> In <code>preview</code>, writes <code>dist/deck.pdf</code>. In a deck that <code>preview</code> does not serve, opens the print view and the print dialog of the browser. <kbd>Esc</kbd> goes back to the deck.</li>
                 <li><kbd>Alt</kbd> and click zooms into a detail. On Linux, use <kbd>Ctrl</kbd> and click.</li>
               </ul>
-              <p>Add <code>?view=scroll</code> to the deck's URL to read it as one long page, or <code>?view=print</code> for the print layout. To present in Teams, share the deck window and keep the speaker view on your own screen.</p>
+              <p>To read the deck as one long page, add <code>?view=scroll</code> to the URL of the deck. For the print view, add <code>?view=print</code>. To present in Teams, share the window of the deck and keep the speaker view on your own screen.</p>
             </section>
 
             <section class="doc__section" id="bundle">
               <h2>One-file bundle</h2>
-              <p><code>byeslide bundle</code> builds the deck, then puts every file it uses into one HTML file: stylesheets, fonts, images, scripts, ES modules, video, audio, and local iframes. The file opens from a download folder with no server and no network.</p>
+              <p><code>byeslide bundle</code> builds the deck and writes it into one HTML file, the bundle. The bundle contains the stylesheets, fonts, images, scripts, ES modules, video, audio, and local iframes of the deck. It opens from a download folder, offline and without a server.</p>
               <ul class="doc-list">
-                <li>Media above <code>--max-asset-mb</code> (20 MB for each file by default) stops the command. The message names the file. Raise the limit, or use <code>--link-large-media</code> to keep a link to the file and send it along.</li>
-                <li>Every megabyte of video adds about 1.33 MB to the HTML file.</li>
-                <li>Files that a script loads while the deck runs, such as <code>fetch("assets/data.json")</code>, are not in the bundle. The command warns with the file and line.</li>
-                <li>Anything loaded from <code>https://</code> still needs a network. The command warns about each one in HTML, CSS and module imports.</li>
+                <li>The limit for a video or audio file is <code>--max-asset-mb</code>, which is 20 MB by default. If a file is larger, <code>bundle</code> stops and names the file. Raise the limit, or pass <code>--link-large-media</code> to keep a relative link and send the file with the bundle.</li>
+                <li>Each megabyte of video adds about 1.33 MB to the bundle.</li>
+                <li><code>bundle</code> cannot include a file that a script loads while the deck runs, such as <code>fetch("assets/data.json")</code>. It warns and gives the file and the line.</li>
+                <li>A file with a URL that starts with <code>http://</code>, <code>https://</code>, or <code>//</code> still needs a network connection. <code>bundle</code> warns about each one in HTML, CSS, and module imports.</li>
               </ul>
-              <p>Use <code>bundle</code> when people should get the live presentation. Use <code>pdf</code> when they need a document to print or annotate.</p>
+              <p>If people need the live deck, use <code>bundle</code>. If people need a document to print or annotate, use <code>pdf</code>.</p>
             </section>
 
             <section class="doc__section" id="skills">
               <h2>Agent skills</h2>
-              <p>Each deck has short instructions for AI agents in <code>.codex/skills/</code>. They point the agent at the right files instead of repeating what the files say.</p>
+              <p>Each deck has short instructions for AI agents in <code>.codex/skills/</code>. A skill tells the agent which files to read. It does not repeat what those files say.</p>
               <dl class="doc-dl">
-                <div><dt><code>byeslide-content</code></dt><dd>Updates slides from the files in <code>content/</code>, and keeps both in sync.</dd></div>
-                <div><dt><code>byeslide-author</code></dt><dd>Creates and edits slides from patterns.</dd></div>
-                <div><dt><code>byeslide-theme</code></dt><dd>Changes the look through the tokens in <code>theme.css</code>. Each new deck should get its own look.</dd></div>
-                <div><dt><code>byeslide-build</code></dt><dd>Builds, previews, checks and exports the deck.</dd></div>
+                <div><dt><code>byeslide-content</code></dt><dd>Updates the slide files from the content files in <code>content/</code>, so that the two agree.</dd></div>
+                <div><dt><code>byeslide-author</code></dt><dd>Creates and edits slide files from pattern files.</dd></div>
+                <div><dt><code>byeslide-theme</code></dt><dd>Changes the theme with the design tokens in <code>theme.css</code>. Give each new deck its own theme.</dd></div>
+                <div><dt><code>byeslide-build</code></dt><dd>Builds, previews, checks, and exports the deck.</dd></div>
               </dl>
             </section>
 
             <section class="doc__section" id="troubleshooting">
               <h2>Troubleshooting</h2>
               <dl class="doc-dl">
-                <div><dt><code>check</code>, <code>screenshot</code> or <code>pdf</code> cannot find a browser</dt><dd>Run <code>byeslide install-browsers</code>.</dd></div>
-                <div><dt>Port 4173 is in use</dt><dd><code>preview</code> tries the next ports and prints the address it uses.</dd></div>
+                <div><dt><code>check</code>, <code>screenshot</code>, or <code>pdf</code> cannot find a browser</dt><dd>Run <code>byeslide install-browsers</code>.</dd></div>
+                <div><dt>Port 4173 is in use</dt><dd><code>preview</code> tries the next ports and prints the URL that it uses.</dd></div>
                 <div><dt>Which version built this deck?</dt><dd>Built decks have a <code>generator</code> meta tag, and <code>window.Byeslide.version</code> returns the version.</dd></div>
               </dl>
             </section>
@@ -512,7 +515,7 @@ Pause here for questions.</code></pre>
     <footer class="site-footer">
       <div class="page footer-row">
         <span class="overprint footer-mark" data-text="Byeslide">Byeslide</span>
-        <p>MIT license. Built on <a href="https://revealjs.com/">Reveal.js</a>.</p>
+        <p>MIT license. Runs on <a href="https://revealjs.com/">Reveal.js</a>.</p>
         <nav aria-label="Footer">
           <a href="https://github.com/mkdevforge/byeslide">GitHub</a>
           <a href="https://www.npmjs.com/package/byeslide">npm</a>
